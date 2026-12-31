@@ -1,56 +1,91 @@
-# Welcome to your Expo app 👋
+# Lumina
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Aplikasi perpustakaan PDF pribadi untuk Android. Offline, tanpa login, dan bukunya diambil dari folder Google Drive milik sendiri, jadi menambah buku tidak perlu membangun ulang aplikasi.
 
-## Get started
+> Proyek pribadi. Repo ini tidak berisi buku atau file PDF apa pun, hanya kode aplikasi.
 
-1. Install dependencies
+## Fitur
 
-   ```bash
+**Perpustakaan**
+- Katalog buku dibaca dari folder Google Drive, lengkap dengan sampul
+- Cari berdasarkan judul atau penulis
+- Urutkan berdasarkan judul, penulis, atau kategori (kategori tampil sebagai rak buku kayu yang bisa digeser)
+- Kategori dan sinopsis buku dibaca dari file info `.txt` di Drive
+- Unduh buku ke penyimpanan privat aplikasi, lalu baca tanpa internet
+
+**Pembaca PDF**
+- Mesin PDF.js di dalam WebView: geser halaman, zoom, loncat ke nomor halaman
+- Cari teks di dalam buku
+- Highlight teks dengan 6 warna, salin teks terpilih
+- Halaman kumpulan highlight, bisa langsung loncat ke halaman asalnya
+- Penanda halaman terakhir dibaca
+
+**Kebiasaan membaca**
+- Target halaman harian, streak dengan api berwarna yang naik level
+- Rekor streak, kalender aktivitas gaya GitHub, grafik 30 hari
+- Pengingat harian
+- Riwayat buku tamat dengan rating bintang
+- Banner kutipan dari buku yang bergeser otomatis di Beranda
+- Tema terang dan gelap
+
+**Keamanan**
+- File PDF disimpan di penyimpanan privat aplikasi, tidak bisa dibuka lewat penyimpanan HP
+- Blokir screenshot di halaman baca (opsional, lewat variabel lingkungan)
+
+## Teknologi
+
+- Expo SDK 58, React Native, TypeScript, expo-router
+- expo-sqlite untuk progres, highlight, dan rating
+- react-native-webview + pdfjs-dist untuk pembaca PDF
+- Google Drive API v3 (hanya baca)
+- EAS Build untuk membuat APK
+
+## Struktur folder Drive
+
+```
+Library/
+  Judul - Penulis.pdf
+  Judul - Penulis.jpg      (sampul, nama sama dengan bukunya)
+  Info/
+    Judul - Penulis.txt    (baris pertama: "Kategori: A, B", sisanya sinopsis)
+  Kutipan/
+    ...                    (file teks berisi kutipan untuk banner Beranda)
+```
+
+## Menjalankan
+
+1. Pasang dependensi:
+
+   ```
    npm install
    ```
 
-2. Start the app
+2. Buat file `.env.local` di root proyek (file ini sudah masuk `.gitignore`, jangan di-commit):
 
-   ```bash
+   ```
+   EXPO_PUBLIC_DRIVE_FOLDER_ID=<id folder Library di Google Drive>
+   EXPO_PUBLIC_DRIVE_API_KEY=<API key Google Drive API>
+   ```
+
+   Opsional, untuk memblokir screenshot di halaman baca:
+
+   ```
+   EXPO_PUBLIC_BLOCK_SCREENSHOT=1
+   ```
+
+3. Buat development build lalu jalankan:
+
+   ```
+   eas build --profile development --platform android
    npx expo start
    ```
 
-In the output, you'll find options to open the app in a
+Bundel PDF.js (`src/pdfjs-bundle.ts`) dibuat dari `scripts/build-pdfjs.js`.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+## Catatan keamanan
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+API key dan ID folder ikut tertanam di dalam APK. Karena itu APK hanya dibagikan ke orang yang dipercaya, dan API key sebaiknya dibatasi hanya untuk Google Drive API.
 
-## Get a fresh project
+## Status
 
-When you're ready, run:
-
-```bash
-npm run reset-project
-```
-
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
-
-### Other setup steps
-
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
-
-## Learn more
-
-To learn more about developing your project with Expo, look at the following resources:
-
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
-
-## Join the community
-
-Join our community of developers creating universal apps.
-
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Masih dikembangkan sebagai proyek pribadi. Screenshot menyusul.
