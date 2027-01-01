@@ -86,6 +86,20 @@ Bundel PDF.js (`src/pdfjs-bundle.ts`) dibuat dari `scripts/build-pdfjs.js`.
 
 API key dan ID folder ikut tertanam di dalam APK. Karena itu APK hanya dibagikan ke orang yang dipercaya, dan API key sebaiknya dibatasi hanya untuk Google Drive API.
 
+## Tampilan
+
+Video Beranda (status dan kutipan yang bergeser otomatis): [beranda.mp4](docs/screenshots/beranda.mp4)
+
+<p>
+  <img src="docs/screenshots/riwayat.jpg" width="230" alt="Riwayat buku tamat dengan rating">
+  <img src="docs/screenshots/perpustakaan-1.jpg" width="230" alt="Perpustakaan, rak kategori">
+  <img src="docs/screenshots/perpustakaan-2.jpg" width="230" alt="Perpustakaan, rak kategori">
+</p>
+<p>
+  <img src="docs/screenshots/highlight.jpg" width="230" alt="Kumpulan highlight">
+  <img src="docs/screenshots/pengaturan.jpg" width="230" alt="Pengaturan">
+</p>
+
 ## Status
 
-Masih dikembangkan sebagai proyek pribadi. Screenshot menyusul.
+Masih dikembangkan sebagai proyek pribadi.
