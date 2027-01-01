@@ -90,7 +90,7 @@ API key dan ID folder ikut tertanam di dalam APK. Karena itu APK hanya dibagikan
 
 Beranda, dengan status dan kutipan yang bergeser otomatis:
 
-<video controls src="docs/screenshots/beranda.mp4" title="Title"></video>
+![gif beranda](docs/screenshots/beranda.gif)
 
 <p>
   <img src="docs/screenshots/riwayat.jpg" width="230" alt="Riwayat buku tamat dengan rating">
