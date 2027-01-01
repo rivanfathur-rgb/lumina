@@ -5,6 +5,27 @@ Aplikasi perpustakaan PDF pribadi untuk Android. Offline, tanpa login, dan bukun
 > Proyek pribadi. Repo ini tidak berisi buku atau file PDF apa pun, hanya kode aplikasi.
 > Buku yang tampil di screenshot adalah koleksi ebook pribadi saya yang tersimpan di Google Drive. Lumina tidak menyertakan buku apa pun: aplikasi ini terhubung ke folder Google Drive dan menampilkan buku yang ada di folder tersebut, jadi isi perpustakaannya selalu mengikuti isi folder Drive pemiliknya.
 
+## Tampilan
+
+Beranda, dengan status dan kutipan yang bergeser otomatis, Perpustakaan, memuat beberapa buku:
+
+<p>
+  <img src="docs/screenshots/beranda.gif" width="230" alt="Beranda, status dan kutipan bergeser otomatis">
+  <img src="docs/screenshots/perpustakaan.gif" width="230" alt="Perpustakaan">
+  <img src="docs/screenshots/buku.gif" width="230" alt="buku">
+</p>
+
+<p>
+  <img src="docs/screenshots/riwayat.jpg" width="230" alt="Riwayat buku tamat dengan rating">
+  <img src="docs/screenshots/perpustakaan-1.jpg" width="230" alt="Perpustakaan, rak kategori">
+  <img src="docs/screenshots/perpustakaan-2.jpg" width="230" alt="Perpustakaan, rak kategori">
+</p>
+<p>
+  <img src="docs/screenshots/highlight.jpg" width="230" alt="Kumpulan highlight">
+  <img src="docs/screenshots/pengaturan.jpg" width="230" alt="Pengaturan">
+</p>
+
+
 ## Fitur
 
 **Perpustakaan**
@@ -86,26 +107,6 @@ Bundel PDF.js (`src/pdfjs-bundle.ts`) dibuat dari `scripts/build-pdfjs.js`.
 ## Catatan keamanan
 
 API key dan ID folder ikut tertanam di dalam APK. Karena itu APK hanya dibagikan ke orang yang dipercaya, dan API key sebaiknya dibatasi hanya untuk Google Drive API.
-
-## Tampilan
-
-Beranda, dengan status dan kutipan yang bergeser otomatis, Perpustakaan, memuat beberapa buku:
-
-<p>
-  <img src="docs/screenshots/beranda.gif" width="230" alt="Beranda, status dan kutipan bergeser otomatis">
-  <img src="docs/screenshots/perpustakaan.gif" width="230" alt="Perpustakaan">
-  <img src="docs/screenshots/buku.gif" width="230" alt="buku">
-</p>
-
-<p>
-  <img src="docs/screenshots/riwayat.jpg" width="230" alt="Riwayat buku tamat dengan rating">
-  <img src="docs/screenshots/perpustakaan-1.jpg" width="230" alt="Perpustakaan, rak kategori">
-  <img src="docs/screenshots/perpustakaan-2.jpg" width="230" alt="Perpustakaan, rak kategori">
-</p>
-<p>
-  <img src="docs/screenshots/highlight.jpg" width="230" alt="Kumpulan highlight">
-  <img src="docs/screenshots/pengaturan.jpg" width="230" alt="Pengaturan">
-</p>
 
 ## Status
 
