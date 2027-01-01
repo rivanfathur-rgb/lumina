@@ -3,6 +3,7 @@
 Aplikasi perpustakaan PDF pribadi untuk Android. Offline, tanpa login, dan bukunya diambil dari folder Google Drive milik sendiri, jadi menambah buku tidak perlu membangun ulang aplikasi.
 
 > Proyek pribadi. Repo ini tidak berisi buku atau file PDF apa pun, hanya kode aplikasi.
+> Buku yang tampil di screenshot adalah koleksi ebook pribadi saya yang tersimpan di Google Drive. Lumina tidak menyertakan buku apa pun: aplikasi ini terhubung ke folder Google Drive dan menampilkan buku yang ada di folder tersebut, jadi isi perpustakaannya selalu mengikuti isi folder Drive pemiliknya.
 
 ## Fitur
 
@@ -88,11 +89,12 @@ API key dan ID folder ikut tertanam di dalam APK. Karena itu APK hanya dibagikan
 
 ## Tampilan
 
-Beranda, dengan status dan kutipan yang bergeser otomatis:
+Beranda, dengan status dan kutipan yang bergeser otomatis, Perpustakaan, memuat beberapa buku:
 
 <p>
   <img src="docs/screenshots/beranda.gif" width="230" alt="Beranda, status dan kutipan bergeser otomatis">
   <img src="docs/screenshots/perpustakaan.gif" width="230" alt="Perpustakaan">
+  <img src="docs/screenshots/buku.gif" width="230" alt="buku">
 </p>
 
 <p>
