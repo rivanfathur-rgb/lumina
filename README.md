@@ -88,7 +88,9 @@ API key dan ID folder ikut tertanam di dalam APK. Karena itu APK hanya dibagikan
 
 ## Tampilan
 
-Video Beranda (status dan kutipan yang bergeser otomatis): [beranda.mp4](docs/screenshots/beranda.mp4)
+Beranda, dengan status dan kutipan yang bergeser otomatis:
+
+<video controls src="docs/screenshots/beranda.mp4" title="Title"></video>
 
 <p>
   <img src="docs/screenshots/riwayat.jpg" width="230" alt="Riwayat buku tamat dengan rating">
